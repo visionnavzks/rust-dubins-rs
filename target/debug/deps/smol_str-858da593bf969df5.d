@@ -1,0 +1,5 @@
+/Users/kuisongzheng/ws/github/steering-functions/rust_lite/target/debug/deps/smol_str-858da593bf969df5.d: /Users/kuisongzheng/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/smol_str-0.2.2/src/lib.rs
+
+/Users/kuisongzheng/ws/github/steering-functions/rust_lite/target/debug/deps/libsmol_str-858da593bf969df5.rmeta: /Users/kuisongzheng/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/smol_str-0.2.2/src/lib.rs
+
+/Users/kuisongzheng/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/smol_str-0.2.2/src/lib.rs:
